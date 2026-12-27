@@ -58,7 +58,7 @@ const projectData = {
 
     paragraphs: [
       "This project analyzes application-related text and classifies sentiment using natural language processing techniques.",
-      "The approaches used include a one-dimensional Convolutional Neural Network and Linear Support Vector Classifier."
+      "The approaches used include a one-dimensional Convolutional Neural Network and Linear Support Vector Classifier.",
       "The project explores how machine learning and deep learning can be applied to understand user opinions and application feedback."
     ]
   },
@@ -77,7 +77,7 @@ const projectData = {
     ],
 
     paragraphs: [
-      "This project applies natural language processing to text related to climate disasters and classifies sentiment using a Multinomial Naive Bayes model."
+      "This project applies natural language processing to text related to climate disasters and classifies sentiment using a Multinomial Naive Bayes model.",
       "This project demonstrates how text classification can be used to explore public sentiment surrounding climate-related events."
     ]
   },
