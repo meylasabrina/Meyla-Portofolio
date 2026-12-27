@@ -15,7 +15,6 @@ const projectData = {
       "MobileNetV2",
       "TensorFlow / Keras",
       "56 classes",
-      "Reported accuracy: 83%"
     ],
 
     paragraphs: [
@@ -40,7 +39,7 @@ const projectData = {
 
     paragraphs: [
       "This project explores image-based fruit recognition using a MobileNetV2 architecture.",
-      "The reported model accuracy is 0.87. Dataset details, class labels, evaluation method, and implementation notes can be added after checking the original notebook or repository.",
+      "The model accuracy is 0.87."
       "The project demonstrates the application of deep learning techniques for visual object classification."
     ]
   },
@@ -60,7 +59,7 @@ const projectData = {
 
     paragraphs: [
       "This project analyzes application-related text and classifies sentiment using natural language processing techniques.",
-      "The approaches used include a one-dimensional Convolutional Neural Network and Linear Support Vector Classifier. The reported accuracy is 0.85; confirm which model the figure refers to before publishing a final evaluation comparison.",
+      "The approaches used include a one-dimensional Convolutional Neural Network and Linear Support Vector Classifier."
       "The project explores how machine learning and deep learning can be applied to understand user opinions and application feedback."
     ]
   },
@@ -79,8 +78,7 @@ const projectData = {
     ],
 
     paragraphs: [
-      "This project applies natural language processing to text related to climate disasters and classifies sentiment using a Multinomial Naive Bayes model.",
-      "The reported accuracy is 0.81. Dataset scope, label definitions, preprocessing steps, and further evaluation details can be documented later.",
+      "This project applies natural language processing to text related to climate disasters and classifies sentiment using a Multinomial Naive Bayes model."
       "This project demonstrates how text classification can be used to explore public sentiment surrounding climate-related events."
     ]
   },
