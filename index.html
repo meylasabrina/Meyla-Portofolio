@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of an Information Systems student exploring intelligent systems, machine learning, and technology.">
+  <title>Meyla Sabrina — Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-background" aria-hidden="true">
+    <span class="ambient-star star-a">✦</span>
+    <span class="ambient-star star-b">✧</span>
+    <span class="ambient-star star-c">·</span>
+    <span class="ambient-star star-d">✦</span>
+    <span class="ambient-star star-e">·</span>
+    <span class="ambient-glow glow-one"></span>
+    <span class="ambient-glow glow-two"></span>
+  </div>
+  <div class="page-grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Meyla Sabrina — Back to home">MS<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Technical Skills</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#organization">Organization</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">PORTFOLIO · 2027</p>
+        <h1 class="hero-name">Meyla<br><em>Sabrina.</em></h1>
+        <p class="hero-subtitle">Information Systems Student <span>|</span> Aspiring AI/ML Engineer</p>
+        <p class="hero-description">Building intelligent systems through technology. Exploring the intersection of data, machine learning, and practical engineering.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-photo-frame">
+        <img src="assets/images/meyla-portrait-new.webp" alt="Portrait of Meyla Sabrina">
+        <div class="hero-photo-placeholder"><span>ADD YOUR PHOTO</span><small>assets/images/meyla-portrait-new.webp</small></div>
+        <div class="hero-photo-caption">MEYLA SABRINA · PORTFOLIO</div>
+      </div>
+      <div class="hero-index">PORTFOLIO / 2026</div>
+    </section>
+
+    <section class="section-shell section-block" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
+      <div class="about-layout">
+        <h2 class="section-title">Curiosity, translated<br>into <em>technology.</em></h2>
+        <div class="about-copy">
+          <p>I am an Information Systems student interested in building practical solutions through programming, data, and machine learning.</p>
+          <p>My work so far includes image classification, natural language processing, and application development. I enjoy learning by experimenting, documenting what works, and improving what does not.</p>
+          <div class="about-note"><span>✦</span> Currently exploring machine learning, intelligent applications, and the possibilities of connected systems.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="projects">
+      <div class="section-topline">
+        <div><div class="section-kicker">02 / SELECTED WORK</div><h2 class="section-title">Projects & <em>Experiments.</em></h2></div>
+        <p class="section-intro">A collection of things I have built, tested, and learned from. Select a project to explore its details.</p>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <button class="project-card project-featured" data-project="fashion">
+          <div class="project-visual visual-fashion"><img class="project-cover" src="assets/images/project-fashion.png" alt="Fashion Product Identifier project screenshot"><span class="visual-label">IMAGE CLASSIFICATION</span><div class="fashion-shapes"><i></i><i></i><i></i></div><span class="visual-number">01</span><span class="project-photo-hint">ADD PROJECT IMAGE</span></div>
+          <div class="project-meta"><span>DEEP LEARNING</span><span>2025 / 2026</span></div>
+          <h3>Fashion Product Identifier</h3><p>Classifying fashion product categories with transfer learning.</p><span class="card-open">View case study ↗</span>
+        </button>
+        <button class="project-card" data-project="fruit">
+          <div class="project-visual visual-fruit"><img class="project-cover" src="assets/images/project-fruit.png" alt="Fruit Image Classification project screenshot"><span class="visual-label">COMPUTER VISION</span><div class="fruit-orb orb-a"></div><div class="fruit-orb orb-b"></div><span class="visual-number">02</span><span class="project-photo-hint">ADD PROJECT IMAGE</span></div>
+          <div class="project-meta"><span>DEEP LEARNING</span><span>2025 / 2026</span></div>
+          <h3>Fruit Image Classification</h3><p>Image recognition using a MobileNetV2-based model.</p><span class="card-open">View case study ↗</span>
+        </button>
+        <button class="project-card" data-project="sentiment">
+          <div class="project-visual visual-sentiment"><img class="project-cover" src="assets/images/project-sentiment.png" alt="Application Sentiment Analysis project screenshot"><span class="visual-label">NATURAL LANGUAGE PROCESSING</span><div class="wave-lines"></div><span class="visual-number">03</span><span class="project-photo-hint">ADD PROJECT IMAGE</span></div>
+          <div class="project-meta"><span>NLP · CLASSIFICATION</span><span>2025 / 2026</span></div>
+          <h3>Application Sentiment Analysis</h3><p>Exploring sentiment classification with machine learning and deep learning.</p><span class="card-open">View case study ↗</span>
+        </button>
+        <button class="project-card" data-project="climate">
+          <div class="project-visual visual-climate"><img class="project-cover" src="assets/images/project-climate.png" alt="Climate Disaster Sentiment Analysis project screenshot"><span class="visual-label">TEXT CLASSIFICATION</span><div class="climate-sun"></div><span class="visual-number">04</span><span class="project-photo-hint">ADD PROJECT IMAGE</span></div>
+          <div class="project-meta"><span>NLP</span><span>2025 / 2026</span></div>
+          <h3>Climate Disaster Sentiment</h3><p>Text classification experiment using Multinomial Naive Bayes.</p><span class="card-open">View case study ↗</span>
+        </button>
+      </div>
+      <p class="small-note">Accuracy figures are based on reported project results; evaluation details and repository links can be added after verification.</p>
+    </section>
+
+    <section class="section-shell section-block" id="skills">
+      <div class="section-kicker">03 / TECHNICAL SKILLS</div>
+      <h2 class="section-title">Tools of the <em>trade.</em></h2>
+      <div class="skills-grid">
+        <article class="skill-panel"><span class="skill-index">01</span><h3>Machine Learning<br>& Deep Learning</h3><ul><li>Data preprocessing</li><li>Regression & classification</li><li>CNN / Keras for image classification</li><li>NLP & sentiment analysis</li><li>Pandas · Scikit-Learn · NLTK</li></ul></article>
+        <article class="skill-panel"><span class="skill-index">02</span><h3>Programming<br>Languages</h3><ul><li>Python</li><li>C and C++</li><li>Java</li><li>Object-oriented programming</li><li>CRUD & file handling</li></ul></article>
+        <article class="skill-panel"><span class="skill-index">03</span><h3>Tools &<br>Platforms</h3><ul><li>Jupyter Notebook</li><li>Google Colab · VS Code</li><li>GitHub</li><li>MySQL · XAMPP</li><li>Google Workspace</li></ul></article>
+        <article class="skill-panel"><span class="skill-index">04</span><h3>Statistical<br>Analysis</h3><ul><li>Hypothesis testing</li><li>t-test · Chi-square</li><li>Mann–Whitney U · Shapiro–Wilk</li><li>Point-biserial correlation</li><li>Descriptive & inferential statistics</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="education">
+      <div class="section-kicker">04 / EDUCATION</div>
+      <div class="section-topline"><h2 class="section-title">Academic <em>background.</em></h2><p class="section-intro">The formal education behind my current interests and technical foundation.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">2025 — PRESENT</div><div class="timeline-body"><h3>University of Singaperbangsa Karawang</h3><p class="timeline-role">Bachelor of Information Systems</p><p>Undergraduate study in information systems, programming, data, and technology-driven problem solving.</p></div></article>
+        <article class="timeline-item"><div class="timeline-date">2022 — 2025</div><div class="timeline-body"><h3>SMK Muhammadiyah Semin</h3><p class="timeline-role">Business Digital</p><p>Vocational education with a focus on digital business and technology-related competencies.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="experience">
+      <div class="section-kicker">05 / EXPERIENCE</div>
+      <div class="section-topline"><h2 class="section-title">Beyond the <em>classroom.</em></h2><p class="section-intro">Academic exposure, new environments, and learning through experience.</p></div>
+      <button class="experience-card" id="whvcseOpen">
+        <div class="experience-monogram">WHVCSE</div>
+        <div class="experience-details"><div class="project-meta"><span>INTERNATIONAL STUDENT MOBILITY</span><span>2026 · 3 MONTHS</span></div><h3>Wuhan Vocational College of Software and Engineering</h3><p>Academic mobility program in China, with a learning focus on Industrial Internet, industrial networking, and automation.</p><span class="card-open">Explore experience & gallery ↗</span></div>
+        <span class="experience-arrow">↗</span>
+      </button>
+    </section>
+
+    <section class="section-shell section-block" id="achievements">
+      <div class="section-kicker">06 / ACHIEVEMENTS</div>
+      <h2 class="section-title">Milestones & <em>recognition.</em></h2>
+      <div class="achievement-list">
+        <article class="achievement-row"><div class="achievement-year">2024</div><div><h3>1st Place — Provincial Scientific Paper Competition (LKTI)</h3><p>Provincial-level competition</p></div><div class="achievement-rank">01 <span>/ WINNER</span></div></article>
+        <article class="achievement-row"><div class="achievement-year">2024</div><div><h3>2nd Place — Provincial Digital Marketing Competition</h3><p>Provincial-level competition</p></div><div class="achievement-rank">02 <span>/ RUNNER-UP</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="organization">
+      <div class="section-kicker">07 / ORGANIZATION</div>
+      <h2 class="section-title">Working with <em>people.</em></h2>
+      <p class="section-intro org-intro">Organizational roles and committee responsibilities that shaped my teamwork, coordination, and event management experience.</p>
+      <div class="org-grid">
+        <article class="org-card">
+          <div class="org-photo"><img src="assets/images/edu.jpeg" alt="Education Division documentation"><span>ADD YOUR PHOTO</span></div>
+          <div class="org-card-copy"><span>MEMBERSHIP</span><h3>Education Division Member</h3><p>Member of the Education Division.</p></div>
+        </article>
+        <article class="org-card">
+          <div class="org-photo"><img src="assets/images/aas.jpeg" alt="Academic Achievement Support documentation"><span>ADD YOUR PHOTO</span></div>
+          <div class="org-card-copy"><span>EVENT LEADERSHIP</span><h3>Head of Organizing Committee</h3><p>Academic Achievement Support.</p></div>
+        </article>
+        <article class="org-card">
+          <div class="org-photo"><img src="assets/images/edufair.jpeg" alt="Education Fair documentation"><span>ADD YOUR PHOTO</span></div>
+          <div class="org-card-copy"><span>FINANCE</span><h3>Organizing Committee Treasurer</h3><p>Education Fair.</p></div>
+        </article>
+        <article class="org-card">
+          <div class="org-photo"><img src="assets/images/sertif sc.jpeg" alt="Study Club documentation"><span>ADD YOUR PHOTO</span></div>
+          <div class="org-card-copy"><span>PROGRAM COORDINATION</span><h3>Event Division Lead</h3><p>Study Club.</p></div>
+        </article>
+      </div>
+      <p class="small-note">To display your documentation, add photos to <code>assets/images</code> using the filenames shown in the image slots.</p>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+  <div class="section-kicker">08 / CONTACT</div>
+
+  <div class="contact-layout">
+    <h2>Let's build<br>something <em>meaningful.</em></h2>
+
+    <div>
+      <p>Have a project, collaboration, or opportunity in mind? I would be glad to connect.</p>
+
+      <a class="button button-primary" href="mailto:meylasbrn@yahoo.com?subject=Portfolio%20Inquiry">
+        Send an email ↗
+      </a>
+
+      <a
+        class="button button-primary"
+        href="https://www.linkedin.com/in/meyla-sabrina-baa393325/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn ↗
+      </a>
+
+      <p class="small-note">Email: meylasbrn@yahoo.com</p>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 · MEYLA SABRINA</span>
+    <span>BUILT WITH CURIOSITY & COFFEE</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+</section>
+
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <section class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <div class="modal-kicker" id="modalKicker">PROJECT DETAILS</div>
+      <h2 id="modalTitle">Project title</h2>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-facts" id="modalFacts"></div>
+      <div class="modal-description" id="modalDescription"></div>
+      <div class="modal-links" id="modalLinks"></div>
+      <div class="modal-gallery" id="modalGallery"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+Add your own photos here using these filenames:
+
+Home portrait:
+meyla-portrait.jpg
+
+Project card covers:
+project-fashion.jpg
+project-fruit.jpg
+project-sentiment.jpg
+project-climate.jpg
+
+Organization:
+org-education-division.jpg
+org-academic-achievement-support.jpg
+org-education-fair.jpg
+org-study-club.jpg
+
+Use your own photos/screenshots. If you use PNG or WEBP, update the corresponding
+image src in index.html. The image areas are designed to crop photos with object-fit: cover.

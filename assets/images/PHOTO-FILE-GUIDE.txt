@@ -1,0 +1,20 @@
+PHOTO FILE GUIDE
+
+Home portrait:
+- assets/images/meyla-portrait.jpeg
+
+Project screenshots:
+- assets/images/project-fashion.png
+- assets/images/project-fruit.png
+- assets/images/project-sentiment.png
+- assets/images/project-climate.png
+
+Organization photos can be added later using:
+- org-education-division.jpg
+- org-academic-achievement-support.jpg
+- org-education-fair.jpg
+- org-study-club.jpg
+
+Project screenshots are displayed with contain-fit so the full screenshot remains visible
+even when the original images have different aspect ratios. Keep filenames and extensions
+exactly as listed, or update the matching src in index.html.

@@ -1,0 +1,7 @@
+Add your own organization photos in this folder using these exact filenames:
+org-education-division.jpg
+org-academic-achievement-support.jpg
+org-education-fair.jpg
+org-study-club.jpg
+
+You can use .png instead, but if you do, also change the matching image src in index.html.
