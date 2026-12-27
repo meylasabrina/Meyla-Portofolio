@@ -39,7 +39,6 @@ const projectData = {
 
     paragraphs: [
       "This project explores image-based fruit recognition using a MobileNetV2 architecture.",
-      "The model accuracy is 0.87."
       "The project demonstrates the application of deep learning techniques for visual object classification."
     ]
   },
